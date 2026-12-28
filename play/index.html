@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Old code playground</title>
+<meta name="claude:search" content="Twelve playable demos remade from 2010 to 2012 university coursework: build a road on a mountain and drive it, ride a roller coaster, solve a 15-puzzle, outrun a treasure guardian, move balls in a ray tracer, shrink photos, grow textures and more. Pick a demo from the row at the top and play on the big sky-blue stage. Each one shows the original program beside it. An algorithm arcade or graphics playground.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#6bcdf3,#0b2f40);--ink:light-dark(#231405,#f3f7ea);--panel:light-dark(#fff,#143e50);--earth:light-dark(#5b2d0a,#2b1607);--pink:light-dark(#c40d74,#ff6fbd);--on-pink:light-dark(#fff,#2a0418);--line:light-dark(#23140533,#f3f7ea33);--field:light-dark(#eef9e6,#0e3040)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sky);color:var(--ink);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+p{margin:0 0 .8em;max-width:66ch}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,select,input,.file{font:700 16px/1.2 Nunito,system-ui,sans-serif;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding-block:18px 10px}h1{font-size:clamp(32px,5vw,46px)}
+nav{display:flex;gap:8px;overflow-x:auto;padding-block:6px 14px;scrollbar-width:thin}
+nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--panel);color:var(--ink);text-decoration:none;font-weight:800;white-space:nowrap}
+nav a[aria-current]{background:var(--pink);color:var(--on-pink)}
+</style>
+<header class="w"><h1>Old code playground</h1></header>
+<nav class="w" id="nav" aria-label="Demos"></nav>
+
+<style>
+#stage{position:relative;height:clamp(340px,62vh,640px);border-radius:20px;overflow:hidden;background:#0c1a22;touch-action:none;user-select:none;-webkit-user-select:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#hint{margin:0 0 10px;max-width:none;font-weight:800;line-height:1.35}
+#bar{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding-block:14px}
+#bar button,.file{min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:14px;background:var(--panel);cursor:pointer;display:inline-flex;align-items:center}
+#bar button.go{background:var(--pink);color:var(--on-pink);border-color:var(--pink)}
+#bar button:disabled{opacity:.45;cursor:default}
+#bar button[aria-pressed=true]{background:var(--ink);color:var(--sky)}
+#bar label.f{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700}
+#bar input[type=range]{width:min(170px,40vw);height:44px;accent-color:var(--pink)}
+#bar select{min-height:44px;padding:0 12px;border:2px solid var(--ink);border-radius:14px;background:var(--panel)}
+.file input{position:absolute;width:1px;height:1px;opacity:0}.file:focus-within{outline:3px solid var(--pink)}
+#say{min-height:1.6em;font-weight:800;margin:0 0 18px;max-width:none}
+</style>
+<main>
+<div class="w">
+<p id="hint"></p>
+<div id="stage"></div>
+<div id="bar"></div>
+<p id="say" role="status"></p>
+</div>
+<style>
+#about{background:var(--panel);padding-block:clamp(26px,4vw,48px)}
+#about .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+#about h2{font-size:clamp(27px,3.6vw,38px);margin-bottom:.4em}
+#about h3{font-size:22px;margin:.9em 0 .3em}
+#about figure{margin:0}#about img{width:100%;height:auto;display:block;border-radius:14px;background:#101014}
+#about figcaption{margin-top:8px;font-size:15px}
+@media(max-width:720px){#about .g{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--earth);color:#fff6e8;padding-block:26px 40px}footer p{margin:0}
+</style>
+<section id="about"><div class="w g">
+<div><h2 id="t"></h2><p id="how"></p><h3>What changed since then</h3><p id="now"></p></div>
+<figure><img id="shot" alt=""><figcaption id="cap"></figcaption></figure>
+</div></section>
+</main>
+<footer><div class="w"><p>Every demo is rewritten from a university project made between 2010 and 2012. The dark pictures are the original programs, running again.</p></div></footer>
+<script src="js/core.js"></script>
+<script src="js/flat.js"></script>
+<script src="js/puzzles.js"></script>
+<script src="js/images.js"></script>
+<script src="js/space.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -28,6 +28,10 @@ Coursework from 2010 to 2012, recovered from old emails and running again.
 | [Computational Linguistics](courses/computational-linguistics) | Python 2 | 4 |
 | [Final project prototype](final-project) | PDDL | 1 |
 
+## Play
+
+[Twelve of these projects as browser demos](play): build a road and drive on it, ride the roller coaster, move the mirror balls.
+
 ## Then and now
 
 [The code review](review) looks at the graphics and geometry courses 15 years later, with a modern rewrite, tests and timings.
@@ -42,6 +46,7 @@ courses/<course>/<number-project>/
     third_party/        code written by others
 final-project/          the dialogue planner
 demos/                  builds and runs the old code, and takes the screenshots
+play/                   browser versions you can play
 review/                 the code review and the modern versions
 docs/screenshots/       what the demos produce
 ```
