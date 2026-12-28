@@ -194,9 +194,9 @@ def prolog():
     terminal("compilers-prolog", t, "Prolog: puzzles and a small compiler")
 
 def dialogue():
-    d = stage("final-project/dialogue-planner", "v0.2"); plan = open(d + "/resultado-lama2011.txt.1").read(); o = py2(d, "binary-search.py", "16\n")
+    d = stage("dialogue-planner", "v0.2"); plan = open(d + "/resultado-lama2011.txt.1").read(); o = py2(d, "binary-search.py", "16\n")
     dom = open(d + "/domainPython.pddl").read(); i = dom.find("(:action")
-    terminal("final-project-dialogue-planner", f"$ python2 binary-search.py\n{o.strip()} 16\n\n-> domainPython.pddl ({dom.count('(:action')} question actions generated)\n\n" + dom[i:i + 420].rstrip() + "\n    ...\n\nPlan found by the LAMA planner in 2012 (questions to ask, in order):\n" + plan, "Dialogue planner")
+    terminal("dialogue-planner", f"$ python2 binary-search.py\n{o.strip()} 16\n\n-> domainPython.pddl ({dom.count('(:action')} question actions generated)\n\n" + dom[i:i + 420].rstrip() + "\n    ...\n\nPlan found by the LAMA planner in 2012 (questions to ask, in order):\n" + plan, "Dialogue planner")
 
 def treasure_shot():
     d, out = treasure(); boards = [b for b in re.split(r"\x1b\[H\x1b\[J(?:\x1b\[3J)?|\x1b\[H\x1b\[2J(?:\x1b\[3J)?", out)[1:] if "#" in b]

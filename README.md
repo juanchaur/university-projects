@@ -28,7 +28,7 @@ Many projects were done with classmates.
 | [Artificial Intelligence 2](courses/artificial-intelligence-2) | Octave / MATLAB | 2 |
 | [Compilers 2](courses/compilers-2) | Prolog | 4 |
 | [Computational Linguistics](courses/computational-linguistics) | Python 2 | 4 |
-| [Final project prototype](final-project) | PDDL | 1 |
+| [Dialogue planner](dialogue-planner) | PDDL | 1 |
 
 ## Play
 
@@ -46,7 +46,7 @@ courses/<course>/<number-project>/
     data/  results/     inputs, and outputs from the time
     docs/               assignments and reports
     third_party/        code written by others
-final-project/          the dialogue planner
+dialogue-planner/       an experiment outside the courses
 demos/                  builds and runs the old code, and takes the screenshots
 play/                   browser versions you can play
 review/                 the code review and the modern versions
