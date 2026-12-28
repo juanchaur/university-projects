@@ -1,0 +1,4 @@
+	- Hemos logrado conseguir que nos clasifique los vertices en simple, boundary y complejo.
+	- Nos hemos quedado bloqueados al intentar calcular las normales. Para clasificar entre interior edge y corner edge.
+	- Por algún motivo, nos devuelve al hacer "verts->GetPoint();" las mismas coordenadas para diferentes id de puntos.
+	- Por este motivo no hemos podido continuar.

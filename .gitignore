@@ -1,0 +1,20 @@
+# System junk
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+*~
+# Build output
+*.o
+*.so
+*.pyc
+# Archives (already unpacked alongside)
+*.zip
+*.rar
+# Compiled programs
+/inteligencia-artificial-1/p3-find-the-treasure/IA-P3-FiTheTreasure-68526-68507/Fi The Treasure/seq-sat-ffha/ffha
+/inteligencia-artificial-1/p4/Fi The Treasure/seq-sat-ffha/ffha
+/infografia-2/p1/Infografia2_P1_68507_68508_68499/resizing/obj/prueba
+/infografia-2/lab2/decimation/obj/cara
+/infografia-2/lab3/Lab3_Info2_v6.2/obj/imgq
+/infografia-2/lab3/Lab3_Info2_v6.2/obj/prueba

@@ -1,0 +1,17 @@
+
+
+::::::::::::::::::::::::::::::::::::::: ESTADISTICAS :::::::::::::::::::::::::::::::::::::::
+Ray Tracing: UPF - Imagen Sintetica 2010-2011
+	Juan Chaur, 68507
+	Pau Cervello, 100774 
+
+Numero Total de lineas trazadas: 33869834
+Numero total de lineas trazadas desde la camara son: 4915200
+Numero total de lineas trazadas para los reflejos: 10100775
+Numero total de lineas trazadas para la refraccion: 5575461
+Numero total de lineas trazadas para las sombras: 13278398
+Numero total de test de interseccion hechos: 33869834
+Numero total de test de interseccion hechos con resultado positivo: 18004671
+Porcentaje de test de interseccion con resultado positivo: 53.158427%
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::

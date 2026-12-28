@@ -1,0 +1,5 @@
+Det Las
+N temperaturas
+N Barcelona
+V bajaran
+Prep en

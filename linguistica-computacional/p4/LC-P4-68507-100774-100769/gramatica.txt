@@ -1,0 +1,6 @@
+LETRA_GRIEGA F
+F SN SV
+SN Det N
+SN N
+SV V SP
+SP Prep SN
