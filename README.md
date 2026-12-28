@@ -1,8 +1,10 @@
 # University projects
 
-Coursework from 2010 to 2012, recovered from old emails and running again.
+**[Play the demos](https://juanchaur.github.io/university-projects/)**
 
-**Keep this repo private.** Many projects were done with classmates, and their names are in the files.
+Some of my university coursework from 2010 to 2012, recovered from old emails and running again. This is only what I could find, not all of it.
+
+Many projects were done with classmates.
 
 | | |
 |---|---|
@@ -30,7 +32,7 @@ Coursework from 2010 to 2012, recovered from old emails and running again.
 
 ## Play
 
-[Twelve of these projects as browser demos](play): build a road and drive on it, ride the roller coaster, move the mirror balls.
+[Twelve of these projects as browser demos](https://juanchaur.github.io/university-projects/) ([code](play)): build a road and drive on it, ride the roller coaster, move the mirror balls.
 
 ## Then and now
 
