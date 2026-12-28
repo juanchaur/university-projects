@@ -1,0 +1,11 @@
+import glob
+
+env = Environment()
+
+#env.Append( CCFLAGS = ['-Wall', '-g', '-DDEBUG'])
+env.Append( CCFLAGS = ['-Wall', '-O6' ] )
+
+sources = glob.glob( '*.cxx' )
+objects = [ env.Object(src) for src in sources ]
+
+env.Program( 'solver', objects )

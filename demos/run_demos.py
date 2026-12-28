@@ -12,6 +12,17 @@ AI1, AI2 = "courses/artificial-intelligence-1/", "courses/artificial-intelligenc
 CL, CO, AM = "courses/computational-linguistics/", "courses/compilers-2/", "courses/audio-and-music/"
 
 # ---------------------------------------------------------------- OpenGL
+def first():
+    s = []
+    for main in ("main.cpp", "pacman-by-daniel.cpp"):
+        d = stage(CG1 + "00-first-opengl", "src")
+        # Daniel's code came in the body of an email, which broke long lines
+        if main != "main.cpp": patch(d, main, (r"Pacman\n", "Pacman"), (r"//([^\n]*)\n\+range", r"//\1 +range"), (r"//\n\*{20,}", "//"))
+        for f in ("main.cpp", "pacman-by-daniel.cpp"):
+            if f != main: os.remove(d + "/" + f)
+        compile_cpp(d); a = App(d); s.append(a.shot("a")); a.close()
+    save("cg1-00-first-opengl", s, labels=["Tomas and Juan", "Daniel"])
+
 def lines():
     d = stage(CG1 + "01-line-rasterization", "src"); compile_cpp(d); a = App(d)
     a.key("2"); a.click(60, 80); a.click(440, 300); s = [a.shot("line")]
@@ -139,6 +150,13 @@ colormap(jet); print('-dpng','-S800,800','b.png');""")
     save("audio-spectral-models", [d + "/a.png", d2 + "/b.png"], labels=["Lab 4: spectral peaks of one frame", "Lab 7: guitar split into harmonics and noise"])
 
 # ---------------------------------------------------------------- Text programs
+def puzzle():
+    d = stage(AI1 + "01-fifteen-puzzle", "src", "data"); out = ""
+    sh("g++ -O2 -w *.cxx -o solver", d, shell=True)
+    for i in (1, 2, 3):
+        o = sh(["./solver", f"instance-{i}.txt"], d, input=b"1\n", timeout=300); out += f"$ ./solver instance-{i}.txt\n" + o[o.index("Puzzle:"):].replace("\n\n", "\n").strip() + "\n\n"
+    terminal("ai1-01-fifteen-puzzle", out.strip(), "IDA* solver")
+
 def treasure():
     d = stage(AI1 + "03-find-the-treasure", "src", "data"); shutil.copytree(os.path.join(ROOT, AI1, "03-find-the-treasure/third_party/ffha"), d + "/seq-sat-ffha")
     f = d + "/seq-sat-ffha"; print("  building the planner"); o = sh("make CFLAGS='-O2 -fcommon -w -ansi' 2>&1 | tail -5", f, shell=True); assert os.path.exists(f + "/ffha"), o
@@ -186,7 +204,7 @@ def treasure_shot():
     s = [terminal("", b.strip("\n"), t, save_to=f"{d}/{i}.png") for i, (b, t) in enumerate(zip(pick, ("Start", "Later", "Later", "End")))]
     print(f"  {len(boards)} boards; ends with:", " ".join(out.split())[-90:]); save("ai1-03-find-the-treasure", s)
 
-DEMOS = dict(lines=lines, transforms=transforms, cameras=cameras, bspline=bspline, shaders=shaders, terrain=terrain, roads=roads, raytracer=raytracer, seam=seam, quilt=quilt, mesh=mesh,
+DEMOS = dict(first=first, puzzle=puzzle, lines=lines, transforms=transforms, cameras=cameras, bspline=bspline, shaders=shaders, terrain=terrain, roads=roads, raytracer=raytracer, seam=seam, quilt=quilt, mesh=mesh,
              neurons=neurons, audio=audio, treasure=treasure_shot, language=language, prolog=prolog, dialogue=dialogue)
 if __name__ == "__main__":
     bad = []

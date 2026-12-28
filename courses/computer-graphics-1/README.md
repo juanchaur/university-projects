@@ -4,6 +4,7 @@
 
 | Project | What it does |
 |---|---|
+| [`00-first-opengl`](00-first-opengl) | The first exercise: a Pac-Man in a landscape. Includes a version by Daniel |
 | [`01-line-rasterization`](01-line-rasterization) | Lines with DDA and Bresenham, and circles |
 | [`02-2d-transforms-v1`](02-2d-transforms-v1) | Move, rotate and scale 2D shapes, first version |
 | [`03-2d-transforms-v2`](03-2d-transforms-v2) | The same project, second version |
@@ -13,6 +14,8 @@
 | [`07-shaders`](07-shaders) | GLSL shaders |
 
 ## Running today
+
+![cg1-00-first-opengl](../../docs/screenshots/cg1-00-first-opengl.png)
 
 ![cg1-01-line-rasterization](../../docs/screenshots/cg1-01-line-rasterization.png)
 

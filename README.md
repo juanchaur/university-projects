@@ -17,12 +17,12 @@ Coursework from 2010 to 2012, recovered from old emails and running again.
 
 | Course | Language | Projects |
 |---|---|---|
-| [Computer Graphics 1](courses/computer-graphics-1) | C++, OpenGL | 7 |
+| [Computer Graphics 1](courses/computer-graphics-1) | C++, OpenGL | 8 |
 | [Computer Graphics 2](courses/computer-graphics-2) | C++, Magick++, VTK | 3 |
 | [Image Synthesis](courses/image-synthesis) | C++, OpenGL | 2 |
 | [Computational Geometry](courses/computational-geometry) | C++, OpenGL | 1 |
 | [Audio and Music](courses/audio-and-music) | Octave / MATLAB | 6 |
-| [Artificial Intelligence 1](courses/artificial-intelligence-1) | PDDL, Python 2 | 2 |
+| [Artificial Intelligence 1](courses/artificial-intelligence-1) | PDDL, Python 2 | 3 |
 | [Artificial Intelligence 2](courses/artificial-intelligence-2) | Octave / MATLAB | 2 |
 | [Compilers 2](courses/compilers-2) | Prolog | 4 |
 | [Computational Linguistics](courses/computational-linguistics) | Python 2 | 4 |
@@ -46,6 +46,6 @@ review/                 the code review and the modern versions
 docs/screenshots/       what the demos produce
 ```
 
-Project numbers are the original ones, so gaps are projects that were not in the emails.
+Gaps in the numbers are projects that were not in the emails.
 
 The old code is as it was handed in. Only the text encoding of 15 files changed, to UTF-8, and duplicate copies were left out. When something needs a fix to run today, [`demos`](demos) fixes a temporary copy.
