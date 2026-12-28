@@ -1,0 +1,13 @@
+varying vec2 tex_coord;
+uniform sampler2D tierramap3;
+
+void main()
+{
+	vec4 out_color;
+	vec4 tierra3 = texture2D(tierramap3,gl_TexCoord[0].xy);
+	out_color = tierra3;
+	
+	//store the final color in the FragColor
+	gl_FragColor = out_color;
+	
+}

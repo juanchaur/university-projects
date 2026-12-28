@@ -1,24 +1,51 @@
 # University projects
 
-Coursework from 2010 to 2012, recovered from old emails. Each folder is one course.
-Many projects were done with classmates, whose names appear in the files, so keep this repo private.
+Coursework from 2010 to 2012, recovered from old emails and running again.
 
-| Folder | What it is |
+**Keep this repo private.** Many projects were done with classmates, and their names are in the files.
+
+| | |
 |---|---|
-| `infografia-1` | OpenGL / C++ exercises: menus, transforms, cameras, splines, shaders |
-| `infografia-2` | Image and mesh processing in C++: image resizing, mesh decimation, lab 3 |
-| `imagen-sintetica` | Ray tracer in C++ (project 1) |
-| `audio-y-musica` | Audio signal processing in Octave/MATLAB |
-| `inteligencia-artificial-1` | Planning with PDDL, and the Python game "Find the Treasure" |
-| `inteligencia-artificial-2` | Neural network exercises in Octave/MATLAB |
-| `procesadores-de-lenguaje-2` | Compiler exercises in Prolog |
-| `linguistica-computacional` | Tagging, language models and an Earley parser in Python |
-| `pfc-dialogue` | Final project prototype: a dialogue planner in PDDL |
+| ![computational-geometry-03-roads](docs/screenshots/computational-geometry-03-roads.png) | ![image-synthesis-02-fractal-terrain](docs/screenshots/image-synthesis-02-fractal-terrain.png) |
+| ![image-synthesis-01-ray-tracer](docs/screenshots/image-synthesis-01-ray-tracer.png) | ![cg1-06-bspline-rollercoaster](docs/screenshots/cg1-06-bspline-rollercoaster.png) |
+| ![cg2-01-seam-carving](docs/screenshots/cg2-01-seam-carving.png) | ![cg2-03-image-quilting](docs/screenshots/cg2-03-image-quilting.png) |
+| ![cg1-07-shaders](docs/screenshots/cg1-07-shaders.png) | ![ai1-03-find-the-treasure](docs/screenshots/ai1-03-find-the-treasure.png) |
 
-## Still missing (attachment too large to fetch automatically)
+[All screenshots](docs/screenshots)
 
-- Imagen Sintetica, final version: email "IMAGEN SINTETICA ACABADA", 14 Jun 2011
-- Geometria Computacional, P3: email "P3 - 68507 - 100774 - 100769", 17 Jun 2011
-- Linguistica Computacional, P3: email "LC - P3 - 68507 -100774-100769", 12 Nov 2011
+## Courses
 
-Compiled files and system junk were left out. Nothing here has been rebuilt or run.
+| Course | Language | Projects |
+|---|---|---|
+| [Computer Graphics 1](courses/computer-graphics-1) | C++, OpenGL | 7 |
+| [Computer Graphics 2](courses/computer-graphics-2) | C++, Magick++, VTK | 3 |
+| [Image Synthesis](courses/image-synthesis) | C++, OpenGL | 2 |
+| [Computational Geometry](courses/computational-geometry) | C++, OpenGL | 1 |
+| [Audio and Music](courses/audio-and-music) | Octave / MATLAB | 6 |
+| [Artificial Intelligence 1](courses/artificial-intelligence-1) | PDDL, Python 2 | 2 |
+| [Artificial Intelligence 2](courses/artificial-intelligence-2) | Octave / MATLAB | 2 |
+| [Compilers 2](courses/compilers-2) | Prolog | 4 |
+| [Computational Linguistics](courses/computational-linguistics) | Python 2 | 4 |
+| [Final project prototype](final-project) | PDDL | 1 |
+
+## Then and now
+
+[The code review](review) looks at the graphics and geometry courses 15 years later, with a modern rewrite, tests and timings.
+
+## Layout
+
+```
+courses/<course>/<number-project>/
+    src/  include/      the code
+    data/  results/     inputs, and outputs from the time
+    docs/               assignments and reports
+    third_party/        code written by others
+final-project/          the dialogue planner
+demos/                  builds and runs the old code, and takes the screenshots
+review/                 the code review and the modern versions
+docs/screenshots/       what the demos produce
+```
+
+Project numbers are the original ones, so gaps are projects that were not in the emails.
+
+The old code is as it was handed in. Only the text encoding of 15 files changed, to UTF-8, and duplicate copies were left out. When something needs a fix to run today, [`demos`](demos) fixes a temporary copy.

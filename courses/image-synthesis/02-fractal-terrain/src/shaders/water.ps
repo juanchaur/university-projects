@@ -1,0 +1,43 @@
+uniform sampler2D Tex0, Tex1, Tex2;
+uniform float WaveHeight, R0;
+varying vec3 ecPos, nor, lightDir;
+varying vec2 tex_coord;
+varying float distance;
+
+
+
+void main(void)
+{
+	float fresnel, specular;
+	vec3 normal, lightVec, refVec;
+
+	vec4 text0 = texture2D(Tex0, tex_coord.xy);
+	vec4 text1 = texture2D(Tex1, tex_coord.xy);
+	vec4 text2 = texture2D(Tex2, tex_coord.xy);
+	
+	vec4 normalMap = texture2D(Tex2, gl_TexCoord[1].xy);
+	normal = normalize(2.0 * normalMap.rgb - 1.0); // decoding normal map
+
+	vec3 ProjCoords = gl_TexCoord[0].xyz;
+	ProjCoords.xz += WaveHeight* normal.rg; // perturbation
+
+	vec4 refractionMap = texture2D(Tex0, tex_coord.xy);
+	vec4 reflectionMap = texture2D(Tex1, tex_coord.xy);
+
+	lightVec = normalize(lightDir);
+
+	refVec = reflect(-lightVec, normal);
+	//specular = max(dot(normalize(refVec), normalize(-ecPos)), 0.0);
+	//specular = pow(specular, 256.0);
+
+
+
+
+	vec4 ax  = mix(reflectionMap, refractionMap, fresnel);// + specular;
+	gl_FragColor = ax;
+	gl_FragColor.a = distance;
+
+	
+//	gl_FragColor = vec4(fresnel);
+//	gl_FragColor = vec4(nor, 1.0);
+}

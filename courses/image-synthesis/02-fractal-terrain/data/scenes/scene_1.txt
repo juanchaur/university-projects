@@ -1,0 +1,14 @@
+point -200 200 -20
+point 200 200 0
+point 200 -200 -10
+point -200 -200 15
+
+triangle 0 2 1
+triangle 0 2 3
+
+compute 0.8
+compute 0.7
+compute 0.5
+compute 0.5
+compute 0.4
+compute 0.4

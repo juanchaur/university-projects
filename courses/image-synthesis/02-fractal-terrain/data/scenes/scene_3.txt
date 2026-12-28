@@ -1,0 +1,11 @@
+point -200 200 10
+point 200 200 -25
+point 0 0 100
+point -200 -200 20
+point 200 -200 -15
+
+
+triangle 0 1 2
+triangle 0 3 2
+triangle 2 3 4
+triangle 1 2 4
